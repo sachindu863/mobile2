@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZone Gadget Store | Best Electronics in Sri Lanka</title>
+    <style>
+        :root {
+            --primary: #007bff;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+            --success: #28a745;
+            --accent: #ff4757;
+            --warning: #f1c40f;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; scroll-behavior: smooth; }
+        
+        header { background: var(--dark); color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .search-container input { padding: 8px; border-radius: 4px; border: none; width: 250px; }
+        
+        nav { background: #333; color: #fff; padding: 10px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-size: 0.9rem; text-transform: uppercase; }
+        nav a:hover { color: var(--primary); }
+
+        /* Offers Banner */
+        .offers-banner { background: var(--accent); color: white; text-align: center; padding: 15px; font-weight: bold; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.8; } 100% { opacity: 1; } }
+
+        .container { width: 90%; margin: auto; padding: 20px; }
+        .category-title { border-left: 5px solid var(--primary); padding-left: 15px; margin-top: 50px; text-transform: uppercase; display: flex; align-items: center; justify-content: space-between; }
+
+        /* Offer Badge Styles */
+        .badge { background: var(--accent); color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; position: absolute; top: 10px; right: 10px; }
+        .old-price { text-decoration: line-through; color: #888; font-size: 1rem; margin-right: 10px; }
+
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 40px; }
+        .product-card { border: 1px solid #eee; padding: 20px; border-radius: 12px; text-align: center; background: white; transition: 0.3s; position: relative; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; background: #f9f9f9; }
+        
+        .price { font-size: 1.4rem; color: #d63031; font-weight: 700; margin: 10px 0; }
+        .availability { color: var(--success); font-size: 0.85rem; font-weight: bold; }
+        
+        .btn-container { display: flex; gap: 10px; justify-content: center; margin-top: 15px; }
+        .btn-cart { background: var(--light); border: 1px solid var(--primary); color: var(--primary); padding: 8px 15px; border-radius: 5px; cursor: pointer; flex: 1; }
+        .btn-buy { background: var(--primary); border: none; color: white; padding: 8px 15px; border-radius: 5px; cursor: pointer; flex: 1; }
+
+        /* Flash Deal Section */
+        .flash-deal-box { background: #fff3cd; border: 2px dashed #ffc107; padding: 20px; border-radius: 15px; margin: 30px 0; text-align: center; }
+
+        .contact-section { background: var(--light); padding: 50px 0; margin-top: 50px; }
+        .contact-form { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+        .btn-submit { background: var(--dark); color: white; border: none; padding: 12px 30px; border-radius: 5px; cursor: pointer; width: 100%; font-size: 1rem; }
+
+        footer { background: var(--dark); color: #fff; text-align: center; padding: 40px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>TechZone</h1></div>
+        <div class="search-container">
+            <input type="text" placeholder="Search gadgets in Sri Lanka...">
+            <button style="padding: 8px; cursor: pointer;">🔍</button>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#offers">Hot Offers</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#smartphones">Smartphones</a>
+        <a href="#laptops">Laptops</a>
+        <a href="#wearables">Wearables</a>
+        <a href="#gaming">Gaming</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="offers" class="offers-banner">
+        🔥 AVURUDU PROMO: 15% OFF on all Smartwatches! Use Code: TECHLKR15 (Limited Time)
+    </section>
+
+    <div class="container">
+
+        <h2 class="category-title">🔥 Hot Deals of the Week <span style="font-size: 0.8rem; background: yellow; color: black; padding: 5px; border-radius: 5px;">NEW</span></h2>
+        
+        <div class="product-grid">
+            <div class="product-card" style="border: 2px solid var(--accent);">
+                <div class="badge">SAVE 25%</div>
+                <img src="https://images.unsplash.com/photo-1612858250170-dd5b2e82a8b8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fFNvbnklMjBXSC0xMDAwWE01fGVufDB8fDB8fHww">
+                <h3>Sony WH-1000XM5</h3>
+                <p>Noise Cancelling Wireless Headphones.</p>
+                <p class="price"><span class="old-price">LKR 125,000</span> LKR 93,750</p>
+                <p class="availability">⚡ Limited Stock Left!</p>
+                <div class="btn-container">
+                    <button class="btn-cart">Add to Cart</button>
+                    <button class="btn-buy" style="background: var(--accent);">Claim Deal</button>
+                </div>
+            </div>
+
+            <div class="product-card" style="border: 2px solid var(--success);">
+                <div class="badge" style="background: var(--success);">BUNDLE DEAL</div>
+                <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=400" alt="Monitor">
+                <h3>Work from Home Kit</h3>
+                <p>24" Monitor + Wireless Mouse + Keyboard.</p>
+                <p class="price"><span class="old-price">LKR 85,000</span> LKR 68,000</p>
+                <p class="availability">✓ Available</p>
+                <div class="btn-container">
+                    <button class="btn-cart">Add to Cart</button>
+                    <button class="btn-buy">Buy Bundle</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge" style="background: #6c5ce7;">FREE SHIPPING</div>
+                <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=400" alt="Speaker">
+                <h3>Beats Pill Speaker</h3>
+                <p>Premium Portable Bluetooth Speaker.</p>
+                <p class="price">LKR 42,500</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container">
+                    <button class="btn-cart">Add to Cart</button>
+                    <button class="btn-buy">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- NEW ARRIVALS -->
+        <h2 id="new-arrivals" class="category-title">✨ New Arrivals</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400" alt="Watch">
+                <h3>Smart Watch Gen 10</h3>
+                <p>OLED Display, Heart Rate & Blood Oxygen.</p>
+                <p class="price">LKR 28,000</p>
+                <p class="availability">✓ New Arrival</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=400" alt="Earbuds">
+                <h3>Air Pods Pro v3</h3>
+                <p>Spatial Audio, 30hr Battery Life.</p>
+                <p class="price">LKR 65,000</p>
+                <p class="availability">✓ New Arrival</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?auto=format&fit=crop&w=400" alt="Drone">
+                <h3>DJI Mini 4 Drone</h3>
+                <p>4K Video, 34 Mins Flight Time.</p>
+                <p class="price">LKR 145,000</p>
+                <p class="availability">✓ New Arrival</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+        </div>
+
+        <div class="flash-deal-box">
+            <h3 style="margin: 0; color: #856404;">⚡ Flash Sale Alert: First 10 Customers get a FREE Powerbank with any Laptop Purchase! ⚡</h3>
+        </div>
+
+        <h2 id="smartphones" class="category-title">Smartphones</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=400" alt="iPhone 15">
+                <h3>Titanium X1 (Pro Max)</h3>
+                <p>Latest A17 Bionic chip, 512GB Storage.</p>
+                <p class="price">LKR 385,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container">
+                    <button class="btn-cart">Add to Cart</button>
+                    <button class="btn-buy">Buy Now</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=400" alt="Galaxy S24">
+                <h3>Galaxy Ultra S24</h3>
+                <p>200MP Camera, AI Features, 12GB RAM.</p>
+                <p class="price">LKR 315,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=400" alt="Pixel 8">
+                <h3>Pixel 8 Pro</h3>
+                <p>Google Tensor G3, Pure Android Experience.</p>
+                <p class="price">LKR 265,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+        </div>
+
+        <h2 id="laptops" class="category-title">Laptops</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=400" alt="Laptop">
+                <h3>ZenBook Ultra M3</h3>
+                <p>16GB RAM, 512GB SSD, Retina Display.</p>
+                <p class="price">LKR 415,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=400" alt="MacBook Air">
+                <h3>MacBook Air M2</h3>
+                <p>Thin and light, 18-hour battery life.</p>
+                <p class="price">LKR 345,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+        </div>
+
+        <!-- WEARABLES -->
+        <h2 id="wearables" class="category-title">Wearables</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=400" alt="Apple Watch">
+                <h3>Apple Watch Series 9</h3>
+                <p>Advanced health features, Always-On display.</p>
+                <p class="price">LKR 145,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=400" alt="Samsung Watch">
+                <h3>Galaxy Watch 6</h3>
+                <p>Personalized heart rate zones, sleep tracking.</p>
+                <p class="price">LKR 95,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://plus.unsplash.com/premium_photo-1711043989409-2b24e127d61f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Rml0Yml0JTIwQ2hhcmdlJTIwNnxlbnwwfHwwfHx8MA%3D%3D">
+                <h3>Fitbit Charge 6</h3>
+                <p>Health & Fitness Tracker with Built-in GPS.</p>
+                <p class="price">LKR 55,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+        </div>
+
+        <!-- GAMING -->
+        <h2 id="gaming" class="category-title">Gaming</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=400" alt="PS5">
+                <h3>PlayStation 5 Slim</h3>
+                <p>Lightning Fast Loading, 4K-TV Gaming.</p>
+                <p class="price">LKR 165,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1693456281728-8f7b29d85303?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8WGJveCUyMFNlcmllcyUyMFh8ZW58MHx8MHx8fDA%3D">
+                <h3>Xbox Series X</h3>
+                <p>True 4K Gaming, 12 Teraflops of power.</p>
+                <p class="price">LKR 175,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1768560886863-7570b744d33b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fE5pbnRlbmRvJTIwU3dpdGNoJTIwT0xFRHxlbnwwfHwwfHx8MA%3D%3D">
+                <h3>Nintendo Switch OLED</h3>
+                <p>7-inch OLED screen, 64GB storage.</p>
+                <p class="price">LKR 115,000</p>
+                <p class="availability">✓ In Stock</p>
+                <div class="btn-container"><button class="btn-cart">Add to Cart</button><button class="btn-buy">Buy Now</button></div>
+            </div>
+        </div>
+
+    </div>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-form">
+            <h2 style="text-align: center;">Inquiry Form</h2>
+            <form action="#">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <textarea rows="5" placeholder="How can we help you?"></textarea>
+                <button type="submit" class="btn-submit">Submit Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>TechZone Gadget Store (Pvt) Ltd.</strong></p>
+        <p>Liberty Plaza, Colombo 03, Sri Lanka</p>
+        <p>&copy; 2026 TechZone Sri Lanka.</p>
+    </footer>
+
+</body>
+</html>
